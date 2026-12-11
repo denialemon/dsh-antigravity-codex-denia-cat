@@ -1,0 +1,68 @@
+{
+  "name": "dsh-Denia-cat",
+  "version": "0.2.2",
+  "description": "A native always-on-top Yaya (娅娅) desktop pet plugin driven by DeepSeek Harness session events.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./protocol": "./src/protocol.js",
+    "./reducer": "./src/reducer.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/",
+    "runtime/__init__.py",
+    "runtime/animation_model.py",
+    "runtime/layout_store.py",
+    "runtime/helper.py",
+    "runtime/bin/",
+    "assets/pet/",
+    "assets/pet-manifest.json",
+    "assets/sounds/",
+    "scripts/build-helper.ps1",
+    "scripts/generate_sounds.py",
+    "cordis.patch.yml",
+    "requirements.txt",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@deepseek-ai/cosmokit": "1.8.5",
+    "@deepseek-ai/schemastery": "3.18.4",
+    "@standard-schema/spec": "1.1.0"
+  },
+  "bundleDependencies": [
+    "@deepseek-ai/cosmokit",
+    "@deepseek-ai/schemastery",
+    "@standard-schema/spec"
+  ],
+  "scripts": {
+    "test": "node --test --test-timeout=15000 test/*.test.js",
+    "build:helper:windows": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-helper.ps1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "desktop-pet",
+    "yaya",
+    "denia",
+    "agent-companion"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/denialemon/dsh-Denia-cat.git"
+  },
+  "homepage": "https://github.com/denialemon/dsh-Denia-cat#readme",
+  "bugs": {
+    "url": "https://github.com/denialemon/dsh-Denia-cat/issues"
+  },
+  "license": "MIT"
+}

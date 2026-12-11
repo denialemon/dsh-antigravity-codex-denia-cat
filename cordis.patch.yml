@@ -1,0 +1,20 @@
+- insert:
+    - id: dsh-Denia-cat
+      name: dsh-Denia-cat
+      config:
+        enabled: true
+        scale: 0.7
+        bubbleScale: 1
+        bubbleStyle: dark-pink
+        bubbleMode: always
+        rareChance: 0.2
+        soundEnabled: true
+        soundStates:
+          - SUCCESS
+          - ERROR
+          - APPROVAL
+        balanceEnabled: true
+        balanceSource: auto
+        reducedMotion: false
+        includeSubagents: false
+        clientTarget: auto
