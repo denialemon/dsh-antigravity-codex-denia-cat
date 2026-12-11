@@ -6,6 +6,66 @@
 
 ---
 
+## 状态动画预览
+
+共包含 **9 套统一规格（`512 × 512`、`24 fps`）透明动画**，以下为全部状态的动图预览：
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/previews/idle.webp" width="180" alt="待机 idle" /><br />
+      <strong>待机（<code>idle</code>）</strong><br />
+      <sub>正面轻呼吸与眨眼常驻</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/previews/thinking.webp" width="180" alt="思考中 thinking" /><br />
+      <strong>思考中（<code>thinking</code>）</strong><br />
+      <sub>模型推理 / 规划思路</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/previews/working.webp" width="180" alt="工作中 working" /><br />
+      <strong>工作中（<code>working</code>）</strong><br />
+      <sub>检索 / 写代码 / 执行命令 / 跑测试</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/previews/waiting.webp" width="180" alt="等待确认 waiting" /><br />
+      <strong>等待确认（<code>waiting</code>）</strong><br />
+      <sub>等待用户审批或输入决策</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/previews/done.webp" width="180" alt="任务完成 done" /><br />
+      <strong>任务完成（<code>done</code>）</strong><br />
+      <sub>本轮任务顺利收工庆祝</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/previews/error.webp" width="180" alt="出错提醒 error" /><br />
+      <strong>遇到错误（<code>error</code>）</strong><br />
+      <sub>工具调用异常或回合出错</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/previews/dragging.webp" width="180" alt="拖拽拎起 dragging" /><br />
+      <strong>拖拽移动（<code>dragging</code>）</strong><br />
+      <sub>鼠标按住拎起调整屏幕位置</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/previews/idle_look.webp" width="180" alt="左右张望 idle_look" /><br />
+      <strong>待机张望（<code>idle_look</code>）</strong><br />
+      <sub>空闲 15~20 秒自动触发微动作</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/previews/lick_blink.webp" width="180" alt="舔手彩蛋 lick_blink" /><br />
+      <strong>舔手彩蛋（<code>lick_blink</code>）</strong><br />
+      <sub>待机随机触发 / 切换状态概率彩蛋</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 三端支持一览
 
 | 维度 | DeepSeek Harness (DSH) | Antigravity（反重力） | OpenAI Codex（Desktop / CLI） |
@@ -210,6 +270,7 @@ dsh plugin add ./dsh-Denia-cat-0.2.2.tgz
 ```text
 dsh-antigravity-codex-denia-cat/
 ├── assets/                          # 三端共享资源：9 套 512x512 透明 WebP 序列帧、pet-manifest.json 与 3 种 WAV 提示音
+├── docs/previews/                   # README 展示用的 9 种状态透明动图预览（WebP）
 ├── src/                             # DSH 插件主逻辑（事件归约、DeepSeek 余额查询、设置同步、进程通信）
 ├── runtime/                         # DSH PySide6 原生透明置顶桌宠窗口与动画状态机
 ├── antigravity/                     # Antigravity（反重力）独立桌宠插件
