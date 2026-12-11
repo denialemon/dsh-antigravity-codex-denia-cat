@@ -1,7 +1,7 @@
 {
   "name": "dsh-Denia-cat",
   "version": "0.2.2",
-  "description": "A native always-on-top Yaya (娅娅) desktop pet plugin driven by DeepSeek Harness session events.",
+  "description": "Native always-on-top Yaya (娅娅) desktop pet suite for DeepSeek Harness (DSH), Antigravity (反重力), and OpenAI Codex.",
   "type": "module",
   "main": "src/index.js",
   "exports": {
@@ -51,6 +51,9 @@
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",
+    "antigravity",
+    "codex",
+    "openai-codex",
     "desktop-pet",
     "yaya",
     "denia",
@@ -58,11 +61,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/denialemon/dsh-Denia-cat.git"
+    "url": "https://github.com/denialemon/dsh-antigravity-codex-denia-cat.git"
   },
-  "homepage": "https://github.com/denialemon/dsh-Denia-cat#readme",
+  "homepage": "https://github.com/denialemon/dsh-antigravity-codex-denia-cat#readme",
   "bugs": {
-    "url": "https://github.com/denialemon/dsh-Denia-cat/issues"
+    "url": "https://github.com/denialemon/dsh-antigravity-codex-denia-cat/issues"
   },
   "license": "MIT"
 }

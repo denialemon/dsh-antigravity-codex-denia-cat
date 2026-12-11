@@ -1,0 +1,44 @@
+{
+  "yaya-desktop-pet": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "{{PYTHON}} {{HOOK_SCRIPT}} --event SessionStart",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "{{PYTHON}} {{HOOK_SCRIPT}} --event PreInvocation",
+        "timeout": 5
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{{PYTHON}} {{HOOK_SCRIPT}} --event PostToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "{{PYTHON}} {{HOOK_SCRIPT}} --event PostInvocation",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "{{PYTHON}} {{HOOK_SCRIPT}} --event Stop",
+        "timeout": 5
+      }
+    ]
+  }
+}
